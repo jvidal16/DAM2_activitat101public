@@ -2,6 +2,11 @@ package cat.inscaparrella;
 
 import java.util.Scanner;
 
+/** Aritmètica segura
+ *
+ *  Les operacions aritmètiques de nombres grans poden
+ *  causar errors de "overflow" i "underflow".
+ */
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
